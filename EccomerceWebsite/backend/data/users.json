@@ -1,0 +1,68 @@
+[
+  {
+    "id": 9,
+    "username": "aman",
+    "email": "aman@gmail.com",
+    "createdAt": "2025-09-08T17:34:34.313Z"
+  },
+  {
+    "id": 10,
+    "username": "sneha",
+    "email": "sneha@gmail.com",
+    "createdAt": "2025-11-22T03:11:45.396Z"
+  },
+  {
+    "id": 12,
+    "username": "snehasharma",
+    "email": "amagn@gmail.com",
+    "createdAt": "2025-11-22T07:05:26.165Z"
+  },
+  {
+    "id": 13,
+    "username": "gauri",
+    "email": "gauri@gmail.com",
+    "createdAt": "2025-11-22T08:54:00.321Z"
+  },
+  {
+    "id": "692278252ecc0cf1a34a675a",
+    "username": "aman",
+    "email": "some@gmail.com",
+    "createdAt": "2025-11-23T02:57:41.192Z"
+  },
+  {
+    "id": "69227f4f2ecc0cf1a34a675d",
+    "username": "amanaa",
+    "email": "son@gmail.com",
+    "createdAt": "2025-11-23T03:28:15.281Z"
+  },
+  {
+    "id": "6922c5c0fb7d95ee5a55ec48",
+    "username": "aman",
+    "email": "aman@female.com",
+    "createdAt": "2025-11-23T08:28:48.181Z"
+  },
+  {
+    "id": "6922c619fb7d95ee5a55ec4b",
+    "username": "mummy",
+    "email": "mummy@gmail.com",
+    "createdAt": "2025-11-23T08:30:17.597Z"
+  },
+  {
+    "id": "6922c6ccfb7d95ee5a55ec52",
+    "username": "didi",
+    "email": "didi@gmail.com",
+    "createdAt": "2025-11-23T08:33:16.731Z"
+  },
+  {
+    "id": "6922d50bce89b5093743d931",
+    "username": "something",
+    "email": "something@gmail.com",
+    "createdAt": "2025-11-23T09:34:03.894Z"
+  },
+  {
+    "id": "6922d7a8f43718e33f37aeb0",
+    "username": "anyone",
+    "email": "anyone@gmail.com",
+    "createdAt": "2025-11-23T09:45:12.898Z"
+  }
+]
